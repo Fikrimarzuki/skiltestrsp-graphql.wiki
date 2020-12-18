@@ -1,4 +1,4 @@
-Welcome to the skiltestrsp-be wiki!
+Welcome to the skiltestrsp-graphql wiki!
 
 ## Documentation
 
@@ -6,7 +6,7 @@ https://documenter.getpostman.com/view/10261536/TVsrEoVA
 
 <br >
 
-# Skill Test menuju RSP Pool - Backend Express
+# Skill Test menuju RSP Pool - Backend Graphql
 
 ## Soal
 
